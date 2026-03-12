@@ -1,25 +1,89 @@
-<!doctype html>
-<html>
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <title>CS208 - Starter Code (UPDATE ME)!</title>
-  <meta name="description" content="">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="style.css">
+<style>
+
+form {
+    width: 420px;
+}
+
+/* makes all the boxes the same width as the form */
+fieldset {
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+</style>
+<meta charset="UTF-8">
+<title>Starting Lineup</title>
 </head>
 
 <body>
-  <h1>HTML Rocks!!</h1>
-  <ul>
-  <li><a href="/hello">Click here to say hello</a></li>
-  <li><button id="hello-link">Click Me!</button></li>
-  <li><button id="joke-button">Dad Joke!</button></li>
-  <script src="script.js"></script>
-  </ul>
-  <img src="funny.png" alt="Funny Image" width="300" height="200">
 
-  <h2 id="joke-display"></h2>
+<h2>Starting Lineup</h2>
+
+<form id="lineupForm">
+
+<!-- radio buttons for draft or final -->
+<fieldset>
+<legend>Status:</legend>
+
+<input type="radio" id="draft" name="status" value="Draft">
+<label for="draft">Draft</label>
+
+<!-- final is checked by default -->
+<input type="radio" id="final" name="status" value="Final" checked>
+<label for="final">Final</label>
+
+</fieldset>
+
+<p>
+<!-- dropdown for game date -->
+<label for="gameDate">Date:</label>
+
+<select id="gameDate" name="gameDate">
+<option value="March 20">March 20</option>
+<option value="March 24">March 24</option>
+<option value="April 2">April 2</option>
+<option value="April 6">April 6</option>
+<option value="April 13">April 13</option>
+</select>
+</p>
+
+<!-- checkboxes for players -->
+<fieldset>
+<legend>Players:</legend>
+
+<input type="checkbox" id="p1" value="Aarav Agarwal">
+<label for="p1">Aarav Agarwal</label><br>
+
+<input type="checkbox" id="p2" value="Ava Johnson">
+<label for="p2">Ava Johnson</label><br>
+
+<input type="checkbox" id="p3" value="Julio Ortiz">
+<label for="p3">Julio Ortiz</label><br>
+
+<input type="checkbox" id="p4" value="Liam Rubio">
+<label for="p4">Liam Rubio</label><br>
+
+<input type="checkbox" id="p5" value="Emma Witherspoon">
+<label for="p5">Emma Witherspoon</label><br>
+
+</fieldset>
+
+<br>
+
+<!-- submit button -->
+<input type="submit" value="Submit">
+
+</form>
+
+<!-- results will appear -->
+<p id="output"></p>
+
+<script src="script.js"></script>
+
 </body>
-
 </html>
